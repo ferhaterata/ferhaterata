@@ -5,7 +5,7 @@
 
 Here are some ideas to get you started:
 -->
-I'm **Ferhat Erata**, an Applied Scientist at **AWS AI**, working on Agentic AI Safety and Neurosymbolic AI.
+I'm **Ferhat Erata**, a Principal AI Security Researcher at **NVIDIA**. I work remotely from New Jersey, focusing on agentic AI safety and neurosymbolic AI.
 
 - 🎓 PhD in Computer Science from **Yale University** (Advisor: Prof. Ruzica Piskac)
 - 🔭 My current research focuses on:
